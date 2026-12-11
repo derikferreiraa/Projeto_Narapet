@@ -1,0 +1,201 @@
+id_produto,nome_produto,categoria,marca,especie,preco_tabela
+1,Ração Standard Cães Filhotes 1kg,Ração,Alegria Pet,Cão,10.90
+2,Ração Standard Cães Filhotes 3kg,Ração,Alegria Pet,Cão,32.90
+3,Ração Standard Cães Filhotes 15kg,Ração,Alegria Pet,Cão,107.90
+4,Ração Super Premium Cães Filhotes 3kg,Ração,Natureza Pet,Cão,70.90
+5,Ração Super Premium Cães Filhotes 10kg,Ração,Natureza Pet,Cão,187.90
+6,Ração Standard Cães Adultos 3kg,Ração,Dogão,Cão,30.90
+7,Ração Standard Cães Adultos 10kg,Ração,Dogão,Cão,83.90
+8,Ração Standard Cães Adultos 15kg,Ração,Alegria Pet,Cão,113.90
+9,Ração Premium Cães Adultos 3kg,Ração,Vita Pet,Cão,47.90
+10,Ração Super Premium Cães Adultos 1kg,Ração,Natureza Pet,Cão,28.90
+11,Ração Standard Cães Raças Pequenas 1kg,Ração,Dogão,Cão,12.90
+12,Ração Standard Cães Raças Pequenas 3kg,Ração,Dogão,Cão,31.90
+13,Ração Standard Cães Raças Pequenas 15kg,Ração,Dogão,Cão,112.90
+14,Ração Premium Cães Raças Pequenas 1kg,Ração,Vita Pet,Cão,18.90
+15,Ração Premium Cães Raças Pequenas 3kg,Ração,Natureza Pet,Cão,39.90
+16,Ração Premium Cães Raças Pequenas 10kg,Ração,Vita Pet,Cão,133.90
+17,Ração Super Premium Cães Raças Pequenas 1kg,Ração,Natureza Pet,Cão,23.90
+18,Ração Super Premium Cães Raças Pequenas 10kg,Ração,Patas e Cia,Cão,195.90
+19,Ração Standard Cães Sênior 1kg,Ração,Alegria Pet,Cão,10.90
+20,Ração Standard Cães Sênior 3kg,Ração,Alegria Pet,Cão,30.90
+21,Ração Premium Cães Sênior 1kg,Ração,Vita Pet,Cão,15.90
+22,Ração Premium Cães Sênior 10kg,Ração,Vita Pet,Cão,129.90
+23,Ração Super Premium Cães Sênior 3kg,Ração,Natureza Pet,Cão,68.90
+24,Ração Super Premium Cães Sênior 10kg,Ração,Patas e Cia,Cão,205.90
+25,Ração Standard Gatos Filhotes 15kg,Ração,Dogão,Gato,131.90
+26,Ração Premium Gatos Filhotes 1kg,Ração,Vita Pet,Gato,19.90
+27,Ração Premium Gatos Filhotes 10kg,Ração,Natureza Pet,Gato,120.90
+28,Ração Super Premium Gatos Filhotes 3kg,Ração,Natureza Pet,Gato,67.90
+29,Ração Standard Gatos Adultos 3kg,Ração,Dogão,Gato,25.90
+30,Ração Premium Gatos Adultos 10kg,Ração,Natureza Pet,Gato,125.90
+31,Ração Premium Gatos Adultos 15kg,Ração,Vita Pet,Gato,195.90
+32,Ração Super Premium Gatos Adultos 1kg,Ração,Focinho Feliz,Gato,23.90
+33,Ração Super Premium Gatos Adultos 10kg,Ração,Patas e Cia,Gato,202.90
+34,Ração Super Premium Gatos Castrados 1kg,Ração,Patas e Cia,Gato,26.90
+35,Ração Super Premium Gatos Castrados 3kg,Ração,Focinho Feliz,Gato,62.90
+36,Ração Standard Gatos Sênior 1kg,Ração,Alegria Pet,Gato,12.90
+37,Ração Premium Gatos Sênior 10kg,Ração,PetForte,Gato,131.90
+38,Ração Premium Gatos Sênior 15kg,Ração,Vita Pet,Gato,176.90
+39,Ração Super Premium Gatos Sênior 1kg,Ração,Natureza Pet,Gato,26.90
+40,Ração Super Premium Gatos Sênior 10kg,Ração,Patas e Cia,Gato,196.90
+41,Bifinho de Frango 50g,Petiscos,Mimos,Cão,29.90
+42,Bifinho de Frango 100g,Petiscos,Bicho Bom,Cão,10.90
+43,Bifinho de Frango 250g,Petiscos,Mimos,Cão,17.90
+44,Bifinho de Carne 100g,Petiscos,Bicho Bom,Cão,25.90
+45,Bifinho de Carne 250g,Petiscos,Alegria Pet,Cão,24.90
+46,Osso Palito 50g,Petiscos,Alegria Pet,Cão,20.90
+47,Osso Palito 100g,Petiscos,Alegria Pet,Cão,25.90
+48,Osso Palito 250g,Petiscos,Mimos,Cão,9.90
+49,Biscoito Integral 50g,Petiscos,Bicho Bom,Cão,23.90
+50,Biscoito Integral 100g,Petiscos,Vita Pet,Cão,14.90
+51,Biscoito Integral 250g,Petiscos,Mimos,Cão,17.90
+52,Petisco Dental 50g,Petiscos,Bicho Bom,Cão,18.90
+53,Petisco Dental 100g,Petiscos,Vita Pet,Cão,21.90
+54,Petisco Dental 250g,Petiscos,Alegria Pet,Cão,20.90
+55,Ossinho de Couro 50g,Petiscos,Alegria Pet,Cão,11.90
+56,Ossinho de Couro 100g,Petiscos,Mimos,Cão,18.90
+57,Ossinho de Couro 250g,Petiscos,Vita Pet,Cão,16.90
+58,Sachê de Atum 50g,Petiscos,Mimos,Gato,20.90
+59,Sachê de Atum 100g,Petiscos,Alegria Pet,Gato,18.90
+60,Sachê de Atum 250g,Petiscos,Mimos,Gato,10.90
+61,Sachê de Frango 50g,Petiscos,Vita Pet,Gato,10.90
+62,Sachê de Frango 100g,Petiscos,Vita Pet,Gato,10.90
+63,Sachê de Frango 250g,Petiscos,Alegria Pet,Gato,19.90
+64,Petisco Cremoso 50g,Petiscos,Bicho Bom,Gato,20.90
+65,Petisco Cremoso 100g,Petiscos,Bicho Bom,Gato,15.90
+66,Petisco Cremoso 250g,Petiscos,Vita Pet,Gato,22.90
+67,Snack Crocante 100g,Petiscos,Mimos,Gato,10.90
+68,Snack Crocante 250g,Petiscos,Alegria Pet,Gato,15.90
+69,Bolinha de Borracha P Azul,Brinquedos,Mimos,Cão,26.90
+70,Bolinha de Borracha P Vermelho,Brinquedos,Mimos,Cão,27.90
+71,Corda Trançada P Vermelho,Brinquedos,Mimos,Cão,51.90
+72,Corda Trançada M Vermelho,Brinquedos,Patas e Cia,Cão,34.90
+73,Mordedor Resistente P Azul,Brinquedos,Patas e Cia,Cão,40.90
+74,Mordedor Resistente M Vermelho,Brinquedos,Patas e Cia,Cão,29.90
+75,Pelúcia com Apito P Vermelho,Brinquedos,Patas e Cia,Cão,22.90
+76,Pelúcia com Apito M Vermelho,Brinquedos,Mimos,Cão,49.90
+77,Pelúcia com Apito G Azul,Brinquedos,Focinho Feliz,Cão,12.90
+78,Pelúcia com Apito G Vermelho,Brinquedos,Patas e Cia,Cão,28.90
+79,Frisbee P Vermelho,Brinquedos,Mimos,Cão,51.90
+80,Frisbee G Azul,Brinquedos,Patas e Cia,Cão,41.90
+81,Frisbee G Vermelho,Brinquedos,Patas e Cia,Cão,53.90
+82,Varinha com Penas P Azul,Brinquedos,Focinho Feliz,Gato,21.90
+83,Varinha com Penas P Vermelho,Brinquedos,Patas e Cia,Gato,19.90
+84,Varinha com Penas M Vermelho,Brinquedos,Focinho Feliz,Gato,47.90
+85,Varinha com Penas G Azul,Brinquedos,Focinho Feliz,Gato,44.90
+86,Varinha com Penas G Vermelho,Brinquedos,Focinho Feliz,Gato,34.90
+87,Ratinho de Pelúcia P Azul,Brinquedos,Mimos,Gato,33.90
+88,Ratinho de Pelúcia M Azul,Brinquedos,Focinho Feliz,Gato,11.90
+89,Ratinho de Pelúcia M Vermelho,Brinquedos,Patas e Cia,Gato,21.90
+90,Ratinho de Pelúcia G Azul,Brinquedos,Patas e Cia,Gato,18.90
+91,Bolinha com Guizo P Azul,Brinquedos,Focinho Feliz,Gato,32.90
+92,Bolinha com Guizo M Vermelho,Brinquedos,Focinho Feliz,Gato,53.90
+93,Bolinha com Guizo G Azul,Brinquedos,Patas e Cia,Gato,16.90
+94,Túnel Dobrável M Azul,Brinquedos,Patas e Cia,Gato,32.90
+95,Túnel Dobrável M Vermelho,Brinquedos,Focinho Feliz,Gato,32.90
+96,Túnel Dobrável G Vermelho,Brinquedos,Mimos,Gato,34.90
+97,Shampoo Neutro Cães Linha Clássica,Higiene e Cuidados,Pelo Brilho,Cão,23.90
+98,Shampoo Neutro Cães Linha Premium,Higiene e Cuidados,Pelo Brilho,Cão,21.90
+99,Shampoo Neutro Gatos Linha Clássica,Higiene e Cuidados,Bicho Bom,Gato,18.90
+100,Shampoo Neutro Gatos Linha Premium,Higiene e Cuidados,Pelo Brilho,Gato,27.90
+101,Condicionador Cães Linha Clássica,Higiene e Cuidados,Pelo Brilho,Cão,14.90
+102,Shampoo Antipulgas Cães Linha Clássica,Higiene e Cuidados,Pelo Brilho,Cão,33.90
+103,Shampoo Antipulgas Gatos Linha Clássica,Higiene e Cuidados,Pelo Brilho,Gato,18.90
+104,Tapete Higiênico 30un Cães Linha Clássica,Higiene e Cuidados,Pelo Brilho,Cão,32.90
+105,Tapete Higiênico 30un Cães Linha Premium,Higiene e Cuidados,Natureza Pet,Cão,34.90
+106,Tapete Higiênico 30un Gatos Linha Clássica,Higiene e Cuidados,Natureza Pet,Gato,24.90
+107,Tapete Higiênico 30un Gatos Linha Premium,Higiene e Cuidados,Bicho Bom,Gato,38.90
+108,Areia Sanitária 4kg Cães Linha Clássica,Higiene e Cuidados,Natureza Pet,Cão,34.90
+109,Areia Sanitária 4kg Gatos Linha Clássica,Higiene e Cuidados,Natureza Pet,Gato,33.90
+110,Escova de Pelos Cães Linha Premium,Higiene e Cuidados,Bicho Bom,Cão,37.90
+111,Escova de Pelos Gatos Linha Clássica,Higiene e Cuidados,Bicho Bom,Gato,25.90
+112,Escova de Pelos Gatos Linha Premium,Higiene e Cuidados,Bicho Bom,Gato,38.90
+113,Cortador de Unhas Cães Linha Clássica,Higiene e Cuidados,Bicho Bom,Cão,24.90
+114,Cortador de Unhas Cães Linha Premium,Higiene e Cuidados,Natureza Pet,Cão,15.90
+115,Cortador de Unhas Gatos Linha Clássica,Higiene e Cuidados,Pelo Brilho,Gato,35.90
+116,Cortador de Unhas Gatos Linha Premium,Higiene e Cuidados,Pelo Brilho,Gato,40.90
+117,Lenço Umedecido 50un Cães Linha Clássica,Higiene e Cuidados,Bicho Bom,Cão,40.90
+118,Lenço Umedecido 50un Cães Linha Premium,Higiene e Cuidados,Natureza Pet,Cão,33.90
+119,Perfume Pet Cães Linha Clássica,Higiene e Cuidados,Pelo Brilho,Cão,19.90
+120,Perfume Pet Cães Linha Premium,Higiene e Cuidados,Bicho Bom,Cão,38.90
+121,Perfume Pet Gatos Linha Clássica,Higiene e Cuidados,Pelo Brilho,Gato,37.90
+122,Perfume Pet Gatos Linha Premium,Higiene e Cuidados,Bicho Bom,Gato,38.90
+123,Escova Dental Pet Cães Linha Premium,Higiene e Cuidados,Natureza Pet,Cão,37.90
+124,Escova Dental Pet Gatos Linha Clássica,Higiene e Cuidados,Pelo Brilho,Gato,28.90
+125,Coleira P Rosa,Acessórios,Focinho Feliz,Cão,16.90
+126,Coleira M Preto,Acessórios,Patas e Cia,Gato,32.90
+127,Peitoral P Preto,Acessórios,Patas e Cia,Gato,29.90
+128,Peitoral M Rosa,Acessórios,Casa do Bicho,Cão,70.90
+129,Peitoral G Preto,Acessórios,Focinho Feliz,Gato,49.90
+130,Peitoral G Rosa,Acessórios,Focinho Feliz,Cão,39.90
+131,Guia Retrátil M Preto,Acessórios,Focinho Feliz,Cão,56.90
+132,Guia Retrátil M Rosa,Acessórios,Casa do Bicho,Cão,45.90
+133,Guia Retrátil M Azul,Acessórios,Focinho Feliz,Cão,84.90
+134,Comedouro Inox P Rosa,Acessórios,Focinho Feliz,Cão,46.90
+135,Comedouro Inox M Preto,Acessórios,Focinho Feliz,Gato,43.90
+136,Comedouro Inox G Preto,Acessórios,Casa do Bicho,Cão,49.90
+137,Comedouro Inox G Rosa,Acessórios,Casa do Bicho,Cão,33.90
+138,Bebedouro Automático P Azul,Acessórios,Casa do Bicho,Cão,67.90
+139,Bebedouro Automático M Rosa,Acessórios,Patas e Cia,Cão,44.90
+140,Bebedouro Automático G Rosa,Acessórios,Casa do Bicho,Cão,60.90
+141,Bebedouro Automático G Azul,Acessórios,Patas e Cia,Cão,71.90
+142,Caixa de Transporte P Rosa,Acessórios,Patas e Cia,Cão,79.90
+143,Caixa de Transporte M Preto,Acessórios,Casa do Bicho,Gato,65.90
+144,Caixa de Transporte M Rosa,Acessórios,Patas e Cia,Cão,73.90
+145,Caixa de Transporte G Preto,Acessórios,Casa do Bicho,Gato,86.90
+146,Caixa de Transporte G Rosa,Acessórios,Casa do Bicho,Cão,90.90
+147,Roupinha P Azul,Acessórios,Focinho Feliz,Gato,62.90
+148,Roupinha M Preto,Acessórios,Patas e Cia,Cão,59.90
+149,Plaquinha de Identificação M Preto,Acessórios,Patas e Cia,Cão,23.90
+150,Plaquinha de Identificação M Rosa,Acessórios,Casa do Bicho,Gato,21.90
+151,Plaquinha de Identificação M Azul,Acessórios,Patas e Cia,Gato,13.90
+152,Plaquinha de Identificação G Rosa,Acessórios,Patas e Cia,Cão,23.90
+153,Antipulgas e Carrapatos Cães Porte M,Saúde,Natureza Pet,Cão,57.90
+154,Antipulgas e Carrapatos Gatos Porte M,Saúde,Vita Pet,Gato,97.90
+155,Antipulgas e Carrapatos Gatos Porte G,Saúde,Vita Pet,Gato,75.90
+156,Vermífugo Cães Porte M,Saúde,Natureza Pet,Cão,54.90
+157,Vermífugo Cães Porte G,Saúde,Natureza Pet,Cão,43.90
+158,Vermífugo Gatos Porte P,Saúde,Natureza Pet,Gato,17.90
+159,Suplemento Vitamínico Cães Porte P,Saúde,Vita Pet,Cão,56.90
+160,Suplemento Vitamínico Cães Porte G,Saúde,Natureza Pet,Cão,44.90
+161,Suplemento Vitamínico Gatos Porte P,Saúde,Natureza Pet,Gato,46.90
+162,Suplemento Vitamínico Gatos Porte G,Saúde,Vita Pet,Gato,36.90
+163,Colírio Veterinário Cães Porte M,Saúde,Natureza Pet,Cão,25.90
+164,Colírio Veterinário Gatos Porte P,Saúde,PetForte,Gato,36.90
+165,Colírio Veterinário Gatos Porte G,Saúde,Natureza Pet,Gato,39.90
+166,Probiótico Cães Porte P,Saúde,Vita Pet,Cão,64.90
+167,Probiótico Gatos Porte P,Saúde,PetForte,Gato,33.90
+168,Probiótico Gatos Porte M,Saúde,PetForte,Gato,51.90
+169,Probiótico Gatos Porte G,Saúde,Natureza Pet,Gato,50.90
+170,Pomada Cicatrizante Cães Porte P,Saúde,Vita Pet,Cão,24.90
+171,Pomada Cicatrizante Cães Porte G,Saúde,Vita Pet,Cão,34.90
+172,Pomada Cicatrizante Gatos Porte M,Saúde,Vita Pet,Gato,19.90
+173,Pomada Cicatrizante Gatos Porte G,Saúde,Natureza Pet,Gato,45.90
+174,Antipulgas Coleira Cães Porte M,Saúde,Vita Pet,Cão,87.90
+175,Antipulgas Coleira Gatos Porte P,Saúde,PetForte,Gato,66.90
+176,Antipulgas Coleira Gatos Porte G,Saúde,Natureza Pet,Gato,99.90
+177,Cama Redonda Pelúcia P Cinza,Camas e Casinhas,Patas e Cia,Cão,88.90
+178,Cama Redonda Pelúcia M Cinza,Camas e Casinhas,Casa do Bicho,Cão,110.90
+179,Cama Redonda Pelúcia M Bege,Camas e Casinhas,Casa do Bicho,Cão,131.90
+180,Cama Retangular Impermeável M Bege,Camas e Casinhas,Patas e Cia,Cão,71.90
+181,Cama Retangular Impermeável G Cinza,Camas e Casinhas,Casa do Bicho,Cão,152.90
+182,Casinha Plástica P Cinza,Camas e Casinhas,Casa do Bicho,Cão,86.90
+183,Casinha Plástica P Bege,Camas e Casinhas,Casa do Bicho,Cão,134.90
+184,Casinha Plástica M Bege,Camas e Casinhas,Patas e Cia,Cão,169.90
+185,Casinha Plástica G Cinza,Camas e Casinhas,Patas e Cia,Cão,136.90
+186,Casinha Plástica G Bege,Camas e Casinhas,Patas e Cia,Cão,217.90
+187,Colchonete Térmico P Cinza,Camas e Casinhas,Casa do Bicho,Cão,98.90
+188,Colchonete Térmico P Bege,Camas e Casinhas,Casa do Bicho,Cão,43.90
+189,Colchonete Térmico M Cinza,Camas e Casinhas,Casa do Bicho,Cão,119.90
+190,Colchonete Térmico M Bege,Camas e Casinhas,Casa do Bicho,Cão,94.90
+191,Colchonete Térmico G Cinza,Camas e Casinhas,Casa do Bicho,Cão,137.90
+192,Colchonete Térmico G Bege,Camas e Casinhas,Casa do Bicho,Cão,152.90
+193,Tapete Refrescante P Cinza,Camas e Casinhas,Patas e Cia,Cão,49.90
+194,Tapete Refrescante P Bege,Camas e Casinhas,Patas e Cia,Cão,58.90
+195,Tapete Refrescante G Cinza,Camas e Casinhas,Casa do Bicho,Cão,71.90
+196,Iglu para Gatos P Cinza,Camas e Casinhas,Casa do Bicho,Gato,92.90
+197,Iglu para Gatos P Bege,Camas e Casinhas,Patas e Cia,Gato,60.90
+198,Iglu para Gatos M Cinza,Camas e Casinhas,Patas e Cia,Gato,75.90
+199,Iglu para Gatos M Bege,Camas e Casinhas,Casa do Bicho,Gato,109.90
+200,Iglu para Gatos G Cinza,Camas e Casinhas,Casa do Bicho,Gato,90.90
